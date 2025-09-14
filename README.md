@@ -27,7 +27,7 @@ Follow these steps to run the project locally:
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/devendraswami103/Online-Judge.git
+   git clone https://github.com/krashnakrashna/Online-Judge.git
    cd Online-Judge
    ```
 
@@ -87,10 +87,5 @@ Contributions are welcome! Please follow these steps:
 5. Open a pull request.
 
 
-## Contact
 
-For queries or support, reach out to **[Devendra Swami](mailto:devendraswami103@gmail.com)**.
 
----
-
-⭐ **If you like this project, give it a star!**
